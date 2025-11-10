@@ -1,0 +1,31 @@
+To fix some issues, you will need [the save editor](https://www.nexusmods.com/clairobscurexpedition33/mods/201)
+
+## Locations not been sent
+* SWC Rock Crystal
+* Manor wardrobe
+
+_Fix it by sending the command: `/send_location <player_name> <location_name>` into the AP console. Only admin and the host can do that_
+
+## I'm starting with Maelle but i have Gustave
+Like the setup guide said, you need to press CTRL + F2 when you get to Spring Meadows. If it doesn't work (and it works, tested with multiple setups, multiple cases), you can send your characters with this command:
+
+_Fix it by sending the command: `/send <player_name> <item_name>` into the AP console. Only admin and the host can do that_
+(Gustave is called: `Frey`)
+
+## Can't enter Flying waters because of Lune
+If you have already camp and an another cinematic has been played. The most efficient way to enter FW is by changing your location with the save editor
+
+## Verso has been nerfed after Lampmaster
+Yeah.. He gets Gustave stats. Use the save editor
+
+## I'm getting Esquie's Abilities without having rock
+Some areas (like after SWC) gives Esquie's abilities and for now, i can't remove abilities, only apply them (yeah, the game is weirdly coded)
+
+## Can't access to Lune and Monoco relationship areas
+Yeah, use a save editor for now or increate their relationship
+
+## I get a crash
+It happens, sorry. The game is generous with save, so it's not a big deal i guess
+
+## MY GAME KEEPS SAVING
+Press CTRL + F1 to force a save.
