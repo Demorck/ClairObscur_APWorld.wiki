@@ -6,6 +6,11 @@ To fix some issues, you will need [the save editor](https://www.nexusmods.com/cl
 
 _Fix it by sending the command: `/send_location <player_name> <location_name>` into the AP console. Only admin and the host can do that_
 
+## The location is not there
+Some locations, sometimnes, not spawn. There are the known ones:
+* Cemetery: Defeat the Nevron
+* Forgotten Battlefield: Fort Ruins - In left ruins near dead end
+
 ## I'm starting with Someone but i have Gustave
 Like the setup guide said, you need to press CTRL + F2 when you get to Spring Meadows. If it doesn't work (and it works, tested with multiple setups, multiple cases), you can send your characters with this command:
 
