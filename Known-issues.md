@@ -17,6 +17,14 @@ Like the setup guide said, you need to press CTRL + F2 when you get to Spring Me
 _Fix it by sending the command: `/send <player_name> <item_name>` into the AP console. Only admin and the host can do that_
 (Gustave is called: `Frey`)
 
+## Some items are not been received (particularly at the beginning)
+After the festival, it's a turning point and it's the place where a lot of issues can occur. 
+* Close the game
+* Go on `\Expedition 33\Sandfall\Binaries\Win64\`
+* Open the most recent json file (the seed_slot.json)
+* Change the value of "last_received" and "last_save" to -1 and save the file
+* Reopen the game, connect, load your game (it should resend all your items)
+
 ## Can't enter Flying waters because of Lune
 If you have already camp and an another cinematic has been played. The most efficient way to enter FW is by changing your location with the save editor
 
