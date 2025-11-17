@@ -40,5 +40,5 @@ Yeah, use a save editor for now or increate their relationship
 ## I get a crash
 It happens, sorry. The game is generous with save, so it's not a big deal i guess
 
-## MY GAME KEEPS SAVING
+## MY GAME KEEPS SAVING / DOESN'T SAVE ANYMORE
 Press CTRL + F1 to force a save.
