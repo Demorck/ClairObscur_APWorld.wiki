@@ -28,6 +28,9 @@ After the festival, it's a turning point and it's the place where a lot of issue
 ## Can't enter Flying waters because of Lune
 If you have already camp and an another cinematic has been played. The most efficient way to enter FW is by changing your location with the save editor
 
+## I'm the Curator area after Flying Water
+Just press the "I'm stuck (stepbro)" button in the pause menu
+
 ## Verso has been nerfed after Lampmaster
 Yeah.. He gets Gustave stats. Use the save editor
 
