@@ -7,3 +7,6 @@ No, only the monolith ticket. It's the same for Act 3 Lumière: Only the fly and
 ## Relationships and merchants are not sending items
 Yes, currently the quests are not sending locations and so do shop rando.
 However shop rando will be release in the next big update !
+
+## Can i play Vanilla with the mod installed ?
+Yes, the mod does nothing if you are not connected
