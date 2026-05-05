@@ -24,6 +24,7 @@ After the festival, it's a turning point and it's the place where a lot of issue
 * Open the most recent json file (the seed_slot.json)
 * Change the value of "last_received" and "last_save" to -1 and save the file
 * Reopen the game, connect, load your game (it should resend all your items)
+* If doesn't work, try pressing CTRL + F2
 
 ## Can't enter Flying waters because of Lune
 If you have already camp and an another cinematic has been played. The most efficient way to enter FW is by changing your location with the save editor
