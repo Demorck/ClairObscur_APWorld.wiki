@@ -8,5 +8,8 @@ No, only the monolith ticket. It's the same for Act 3 Lumière: Only the fly and
 Yes, currently the quests are not sending locations and so do shop rando.
 However shop rando will be release in the next big update !
 
+## How can i get the password for Esquie's Nest ?
+The password is automatically when you get the area of Esquie's Nest. So, if you can go to Esquie's Nest (check the poptracker, if you can), you can go through Sunniso.
+
 ## Can i play Vanilla with the mod installed ?
 Yes, the mod does nothing if you are not connected
