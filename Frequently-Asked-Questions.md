@@ -12,4 +12,4 @@ However shop rando will be release in the next big update !
 The password is automatically when you get the area of Esquie's Nest. So, if you can go to Esquie's Nest (check the poptracker, if you can), you can go through Sunniso.
 
 ## Can i play Vanilla with the mod installed ?
-Yes, the mod does nothing if you are not connected
+Yes, the mod does nothing if you are not connected. Be sure to restart the game though if you played with the mod.
