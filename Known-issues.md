@@ -1,10 +1,15 @@
 To fix some issues, you will need [the save editor](https://www.nexusmods.com/clairobscurexpedition33/mods/201)
 
 ## Locations not been sent
-* SWC Rock Crystal
-* Manor wardrobe
-
 _Fix it by sending the command: `/send_location <player_name> <location_name>` into the AP console. Only admin and the host can do that_
+
+## My characters doesn't have skills at the beginning
+Restart the game.
+
+
+---
+
+# Before
 
 ## The location is not there
 Some locations, sometimnes, not spawn. There are the known ones:
@@ -15,7 +20,6 @@ Some locations, sometimnes, not spawn. There are the known ones:
 Like the setup guide said, you need to press CTRL + F2 when you get to Spring Meadows. If it doesn't work (and it works, tested with multiple setups, multiple cases), you can send your characters with this command:
 
 _Fix it by sending the command: `/send <player_name> <item_name>` into the AP console. Only admin and the host can do that_
-(Gustave is called: `Frey`)
 
 ## Some items are not been received (particularly at the beginning)
 After the festival, it's a turning point and it's the place where a lot of issues can occur. 
