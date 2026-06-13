@@ -13,3 +13,12 @@ The password is automatically when you get the area of Esquie's Nest. So, if you
 
 ## Can i play Vanilla with the mod installed ?
 Yes, the mod does nothing if you are not connected. Be sure to restart the game though if you played with the mod.
+
+## How to delete all mods ?
+You need to delete those files/folder:
+- `Sandfall/Binaries/[WinGDK or Win64]/ue4ss` folder
+- `Sandfall/Binaries/[WinGDK or Win64]/dwmapi.dll` file
+- `Sandfall/Binaries/[WinGDK or Win64]/lua-apclientpp.dll` file
+- `Sandfall\Content\Paks\LogicMods\ClairObscurRandomizer.pak` file
+- `Sandfall\Content\Paks\LogicMods\ClairObscurRandomizer.ucas` file
+- `Sandfall\Content\Paks\LogicMods\ClairObscurRandomizer.utoc` file
