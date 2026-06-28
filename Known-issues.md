@@ -9,7 +9,7 @@ Restart the game.
 
 ---
 
-# Before
+# Before (<= v0.2.1 - client mod)
 
 ## The location is not there
 Some locations, sometimnes, not spawn. There are the known ones:
