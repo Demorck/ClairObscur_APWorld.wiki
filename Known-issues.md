@@ -6,6 +6,8 @@ _Fix it by sending the command: `/send_location <player_name> <location_name>` i
 ## My characters doesn't have skills at the beginning
 Restart the game.
 
+## Esquie have one more progressive rock (fly but poptracker says that i only have corals)
+Yeah, vanilla esquie location gives one progressive rock for no reason. I'm investigating that. Not a big deal though
 
 ---
 
