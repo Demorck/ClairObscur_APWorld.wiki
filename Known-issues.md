@@ -12,6 +12,9 @@ Restart the game.
 ## Esquie have one more progressive rock (fly but poptracker says that i only have corals)
 Yeah, vanilla esquie location gives one progressive rock for no reason. I'm investigating that. Not a big deal though
 
+## I died but my reserve party was characters that i do not unlocked
+Yeah, it happens. I don't know why it happens though. 
+
 ## I'm blocked with the curator in the camp
 You can use the "Unstuck Button" in the pause menu. The button only appears if you are connected though.
 
