@@ -1,4 +1,7 @@
-## In checks, there are location names, what is this ?
+## What is randomized in this integration ?
+[See here](https://github.com/Demorck/ClairObscur_APWorld/wiki/Locations-and-items-randomized)
+
+## In checks, there are area names, what is this ?
 To prevent to access a lot of areas and checks with 2 progressive rocks (esquie & swim), a lot of Region are locked behind ticket. So you can't enter to Flying Water until you have the Flying Waters ticket.
 
 ## Do I still need to do visages and sirene to access the monolith?
