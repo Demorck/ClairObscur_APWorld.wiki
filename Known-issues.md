@@ -6,11 +6,14 @@ _Fix it by sending the command: `/send_location <player_name> <location_name>` i
 ## I'm stuttering a lot in world map
 Just disable the minimap by pressing "m"
 
+## With shopsanity on, Noco is not here anymore in flying waters
+I forgot about that, when i released the shopsanity version. I'm actively checking if i can always spawn Noco. For now, you can send your items with the command above
+
 ## My characters doesn't have skills at the beginning
 Restart the game.
 
 ## Esquie have one more progressive rock (fly but poptracker says that i only have corals)
-Yeah, vanilla esquie location gives one progressive rock for no reason. I'm investigating that. Not a big deal though
+I don't know why it happens, if it happened to you, please give me your client log :)
 
 ## I died but my reserve party was characters that i do not unlocked
 Yeah, it happens. I don't know why it happens though. 
