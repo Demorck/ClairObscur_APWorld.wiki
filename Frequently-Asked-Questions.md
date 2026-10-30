@@ -7,9 +7,8 @@ To prevent to access a lot of areas and checks with 2 progressive rocks (esquie 
 ## Do I still need to do visages and sirene to access the monolith?
 No, only the monolith ticket. It's the same for Act 3 Lumière: Only the fly and the Lumière ticket is needed.
 
-## Relationships and merchants are not sending items
-Yes, currently the quests are not sending locations and so do shop rando.
-However shop rando will be release in the next big update !
+## Relationships / Quests
+Yes, currently the quests are not sending locations
 
 ## How can i get the password for Esquie's Nest ?
 The password is automatically when you get the area of Esquie's Nest. So, if you can go to Esquie's Nest (check the poptracker, if you can), you can go through Sunniso.
