@@ -1,3 +1,7 @@
+## AI Disclosure
+No gen AI are used for this project. Used it for some niche stuff (like logical stuff or when i've done the refactor stuff to just critic some of my choices) but lines, code and everything by me are not AI generated
+
+
 ## What is randomized in this integration ?
 [See here](https://github.com/Demorck/ClairObscur_APWorld/wiki/Locations-and-items-randomized)
 
